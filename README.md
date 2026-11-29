@@ -1,7 +1,11 @@
 # SurvKit Maps
 
-Offline map packages for the SurvKit app, for regions that are not covered by
-the default map source.
+Offline map packages for the [SurvKit](https://borisniehaus.de/survkit) app,
+for regions that are not covered by the default map source.
+
+SurvKit is an emergency and preparedness app for Europe that works without an
+internet connection: first aid, knowledge, tools, supplies and offline maps.
+More at <https://borisniehaus.de/survkit>.
 
 Each release contains PMTiles archives (vector tiles, Protomaps Basemap v4
 schema, zoom 0-15), cut from the daily Protomaps planet build by bounding box.
