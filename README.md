@@ -30,10 +30,21 @@ contains parts of the neighbouring countries.
 | `luxembourg_20261129.pmtiles` | Luxembourg | 5.73, 49.44, 6.53, 50.19 |
 | `czechia_20261129.pmtiles` | Czechia | 12.09, 48.55, 18.86, 51.06 |
 
+Release `v2`, cut from the Protomaps build of 2026-12-23. The four parts of
+Ukraine overlap, so that the large cities near an edge are complete in at
+least one package; Crimea is in the southern one.
+
+| Package | Region | Bounding box (W, S, E, N) |
+|---|---|---|
+| `ukraine_west_20261223.pmtiles` | Ukraine, west (Lviv, Ivano-Frankivsk, Rivne, Vinnytsia, Zhytomyr) | 22.10, 47.60, 28.90, 52.45 |
+| `ukraine_north_20261223.pmtiles` | Ukraine, north (Kyiv, Chernihiv, Sumy, Cherkasy, Poltava) | 28.20, 48.90, 35.10, 52.45 |
+| `ukraine_south_20261223.pmtiles` | Ukraine, south (Odesa, Mykolaiv, Kherson, Dnipro, Crimea) | 28.10, 44.30, 36.70, 49.20 |
+| `ukraine_east_20261223.pmtiles` | Ukraine, east (Kharkiv, Dnipro, Zaporizhzhia, Donetsk, Luhansk) | 34.40, 46.00, 40.30, 52.45 |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
-pmtiles extract https://build.protomaps.com/20261129.pmtiles <file> --bbox=<W,S,E,N> --maxzoom=15
+pmtiles extract https://build.protomaps.com/<build date>.pmtiles <file> --bbox=<W,S,E,N> --maxzoom=15
 ```
 
 ## License and attribution
