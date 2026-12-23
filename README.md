@@ -40,6 +40,7 @@ least one package; Crimea is in the southern one.
 | `ukraine_north_20261223.pmtiles` | Ukraine, north (Kyiv, Chernihiv, Sumy, Cherkasy, Poltava) | 28.20, 48.90, 35.10, 52.45 |
 | `ukraine_south_20261223.pmtiles` | Ukraine, south (Odesa, Mykolaiv, Kherson, Dnipro, Crimea) | 28.10, 44.30, 36.70, 49.20 |
 | `ukraine_east_20261223.pmtiles` | Ukraine, east (Kharkiv, Dnipro, Zaporizhzhia, Donetsk, Luhansk) | 34.40, 46.00, 40.30, 52.45 |
+| `turkey_20261223.pmtiles` | Türkiye | 25.50, 35.75, 44.90, 42.25 |
 
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
