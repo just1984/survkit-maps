@@ -42,6 +42,13 @@ least one package; Crimea is in the southern one.
 | `ukraine_east_20261223.pmtiles` | Ukraine, east (Kharkiv, Dnipro, Zaporizhzhia, Donetsk, Luhansk) | 34.40, 46.00, 40.30, 52.45 |
 | `turkey_20261223.pmtiles` | Türkiye | 25.50, 35.75, 44.90, 42.25 |
 
+Release `v3`, cut from the Protomaps build of 2026-12-23.
+
+| Package | Region | Bounding box (W, S, E, N) |
+|---|---|---|
+| `lebanon_20261223.pmtiles` | Lebanon (Beirut, Tripoli, Sidon, Tyre, Baalbek) | 35.05, 33.00, 36.68, 34.75 |
+| `syria_20261223.pmtiles` | Syria (Damascus, Aleppo, Homs, Latakia, Deir ez-Zor) | 35.55, 32.25, 42.45, 37.40 |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
