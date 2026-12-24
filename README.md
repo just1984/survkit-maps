@@ -55,6 +55,14 @@ Release `v4`, cut from the Protomaps build of 2026-12-23.
 |---|---|---|
 | `denmark_20261223.pmtiles` | Denmark (Copenhagen, Aarhus, Odense, Aalborg, Bornholm) | 8.00, 54.50, 15.25, 57.80 |
 
+Release `v5`, cut from the Protomaps build of 2026-12-23. These two packages are cut
+along a polygon that follows the border instead of a bounding box (`regions/`).
+
+| Package | Region | Polygon |
+|---|---|---|
+| `finland_south_20261223.pmtiles` | Finland south of 63.7° N (Helsinki, Espoo, Tampere, Turku, Åland, Jyväskylä, Kuopio, Vaasa) | `regions/finland_south.geojson` |
+| `finland_north_20261223.pmtiles` | Finland north of 63.5° N (Oulu, Kokkola, Kajaani, Rovaniemi, Inari) | `regions/finland_north.geojson` |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
