@@ -49,6 +49,12 @@ Release `v3`, cut from the Protomaps build of 2026-12-23.
 | `lebanon_20261223.pmtiles` | Lebanon (Beirut, Tripoli, Sidon, Tyre, Baalbek) | 35.05, 33.00, 36.68, 34.75 |
 | `syria_20261223.pmtiles` | Syria (Damascus, Aleppo, Homs, Latakia, Deir ez-Zor) | 35.55, 32.25, 42.45, 37.40 |
 
+Release `v4`, cut from the Protomaps build of 2026-12-23.
+
+| Package | Region | Bounding box (W, S, E, N) |
+|---|---|---|
+| `denmark_20261223.pmtiles` | Denmark (Copenhagen, Aarhus, Odense, Aalborg, Bornholm) | 8.00, 54.50, 15.25, 57.80 |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
