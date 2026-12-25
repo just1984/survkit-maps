@@ -63,6 +63,14 @@ along a polygon that follows the border instead of a bounding box (`regions/`).
 | `finland_south_20261223.pmtiles` | Finland south of 63.7° N (Helsinki, Espoo, Tampere, Turku, Åland, Jyväskylä, Kuopio, Vaasa) | `regions/finland_south.geojson` |
 | `finland_north_20261223.pmtiles` | Finland north of 63.5° N (Oulu, Kokkola, Kajaani, Rovaniemi, Inari) | `regions/finland_north.geojson` |
 
+Release `v6`, cut from the Protomaps build of 2026-12-23, also along polygons.
+
+| Package | Region | Polygon |
+|---|---|---|
+| `estonia_20261223.pmtiles` | Estonia (Tallinn, Tartu, Narva, Pärnu, Saaremaa, Hiiumaa) | `regions/estonia.geojson` |
+| `latvia_20261223.pmtiles` | Latvia (Riga, Daugavpils, Liepāja, Jelgava, Ventspils) | `regions/latvia.geojson` |
+| `lithuania_20261223.pmtiles` | Lithuania (Vilnius, Kaunas, Klaipėda, Šiauliai, Panevėžys) | `regions/lithuania.geojson` |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
