@@ -71,6 +71,14 @@ Release `v6`, cut from the Protomaps build of 2026-12-23, also along polygons.
 | `latvia_20261223.pmtiles` | Latvia (Riga, Daugavpils, Liepāja, Jelgava, Ventspils) | `regions/latvia.geojson` |
 | `lithuania_20261223.pmtiles` | Lithuania (Vilnius, Kaunas, Klaipėda, Šiauliai, Panevėžys) | `regions/lithuania.geojson` |
 
+Release `v7`, cut from the Protomaps build of 2026-12-23, also along polygons.
+
+| Package | Region | Polygon |
+|---|---|---|
+| `portugal_20261223.pmtiles` | Mainland Portugal (Lisbon, Porto, Coimbra, Braga, Évora, Faro) | `regions/portugal.geojson` |
+| `azores_20261223.pmtiles` | Azores (Ponta Delgada, Angra do Heroísmo, Horta, all nine islands) | `regions/azores.geojson` |
+| `madeira_20261223.pmtiles` | Madeira and Porto Santo (Funchal) | `regions/madeira.geojson` |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
