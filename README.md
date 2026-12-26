@@ -79,6 +79,16 @@ Release `v7`, cut from the Protomaps build of 2026-12-23, also along polygons.
 | `azores_20261223.pmtiles` | Azores (Ponta Delgada, Angra do Heroísmo, Horta, all nine islands) | `regions/azores.geojson` |
 | `madeira_20261223.pmtiles` | Madeira and Porto Santo (Funchal) | `regions/madeira.geojson` |
 
+Release `v8`, cut from the Protomaps build of 2026-12-26. The southern package is cut
+along a polygon so that Wales is complete in one package.
+
+| Package | Region | Bounding box (W, S, E, N) or polygon |
+|---|---|---|
+| `gb_scotland_20261226.pmtiles` | Scotland (Edinburgh, Glasgow, Aberdeen, Inverness, Hebrides, Orkney, Shetland) | -8.80, 54.60, -0.60, 60.95 |
+| `gb_england_north_20261226.pmtiles` | Northern England (Manchester, Liverpool, Leeds, Newcastle) and the Isle of Man | -4.90, 52.90, 0.50, 55.85 |
+| `gb_england_south_20261226.pmtiles` | Southern England (London, Birmingham, Bristol, Norwich, Plymouth) and Wales | `regions/england_south_wales.geojson` |
+| `ireland_20261226.pmtiles` | Ireland and Northern Ireland (Dublin, Cork, Galway, Belfast, Derry) | -10.80, 51.30, -5.30, 55.50 |
+
 Command used for each package (with the [pmtiles CLI](https://github.com/protomaps/go-pmtiles)):
 
 ```
